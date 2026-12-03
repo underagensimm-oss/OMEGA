@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OMEGA private state and user data
+omega_brain.json
+omega_data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+memory/
+private/
+secrets/
+.env
+.env.*
+*.log
+
+# OMEGA local exports and backups
+*.bak
+*.backup
+*.old
+*.pre_*
+*.tmp
+*.swp
+storage/
+Downloads/
+OMEGA_GITHUB_AUDIT*
+OMEGA_MASTER_AUDIT*
+OMEGA_TECHNICAL_AUDIT*
